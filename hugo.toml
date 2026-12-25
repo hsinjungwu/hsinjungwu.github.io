@@ -1,7 +1,7 @@
 baseURL = "https://hsinjungwu.github.io"
 title = "FR4NK 乾一杯 🍻"
 theme = "hugo-coder"
-languageCode = "en"
+locale = "en"
 defaultContentLanguage = "en"
 pygmentsStyle = "native"
 pygmentsCodeFences = true
@@ -133,7 +133,7 @@ weight = 4
 url = "https://www.linkedin.com/in/hsinjungwu/"
 
 [languages.en]
-languageName = ":uk:"
+label = ":uk:"
 
 [[languages.en.menu.main]]
 name = "About"
