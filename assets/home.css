@@ -1,0 +1,12 @@
+@media only screen and (max-width: 768px) {
+  .about .avatar img {
+    width: 10rem;
+  }
+
+  /* Reserve space for the expanded menu, including its 2rem offset. */
+  .wrapper:has(.about .avatar) .navigation:has(#menu-toggle:checked) {
+    display: flow-root;
+    height: auto;
+    padding-bottom: 2rem;
+  }
+}
